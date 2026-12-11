@@ -8,5 +8,6 @@ OpenAI Codex виконував локальну реалізацію, пере�
 | 2   | [Сценарії](P01.md#p01-scope), [вимоги до БД і логів](P01.md#p01-lr2)      | `bf5c661` і `3e8222d` · тести прототипу й PostgreSQL. [Аудит](../docs/audit/lab-02.md)                             |
 | 3   | [Тестування](P01.md#p01-lr3)                                              | `1bbe7d4` і `414b0c4` · `make test`, `make mutation`. [Аудит](../docs/audit/lab-03.md)                             |
 | 4   | [CI/CD](P01.md#p01-lr4), [негативний тест](P01.md#p01-lr1-lr4)            | `d8afd93` і `a723eb3` · `actionlint`, перевірка subjects, `make container-check`. [Аудит](../docs/audit/lab-04.md) |
+| 5   | [Профілювання і DI](P01.md#p01-lr5)                                       | `fa66556` і `41a056c` · `make load`, `make profile`, звірка `/version`. [Аудит](../docs/audit/lab-05.md)           |
 
 [P02 від24.11](P02.md) стосується всіх п’яти специфікацій, аудиту та процедури здачі. Його зауваження до ЛР4 привело до документаційного виправлення в `24932a1` і повторної локальної перевірки. [Фрагмент P02](P02.md#p02-lr4) · [Вивід перевірки](../evidence/lab04-ci-format-drill.txt)
