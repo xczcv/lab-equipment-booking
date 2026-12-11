@@ -16,6 +16,7 @@ mutation:
 container-check:
 	sh scripts/check-container.sh
 
-load profile:
+# GNU Make 4.x treats a leading "load " as a directive.
+profile load:
 	npm run build
 	sh scripts/with-postgres.sh node bench/run.js $@
