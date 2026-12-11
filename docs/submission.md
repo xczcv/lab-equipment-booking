@@ -1,22 +1,24 @@
 # Матеріали до захисту
 
-[DEFENSE для ЛР4](defense/lab-04/DEFENSE.md) · [Критерії](specs/lab-04.md) · [Аудит](audit/lab-04.md)
+[DEFENSE для ЛР5](defense/lab-05/DEFENSE.md) · [Критерії](specs/lab-05.md) · [Аудит](audit/lab-05.md)
 
-| ЛР  | Spec, ADR та аудит                                                                                                                                 | Локальний зріз                                         | Команда й докази                                                                                                                                                                                                                                                             | Гілка                                                                                  |
-| --- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| 1   | [Spec](specs/lab-01.md) · [ADR HTTP](../adr/0005-http-foundation.md) · [Аудит](audit/lab-01.md)                                                    | `lab-01` · `7ed3a2a`                                   | `npm ci && make check`. [Чиста перевірка](../evidence/lab01-clean-check.txt), [негативний hook](../evidence/lab01-hook.txt), [межі pre-push](../evidence/lab01-pre-push-scope.txt)                                                                                           | [`feature/lab-01`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-01) |
-| 2   | [Spec](specs/lab-02.md) · [ADR PostgreSQL](../adr/0001-postgresql.md) · [ADR контексту](../adr/0002-request-context.md) · [Аудит](audit/lab-02.md) | `lab-02-prototype` · `bf5c661` та `lab-02` · `3e8222d` | Після `npm run build` виконайте `node --test test/prototype.test.js` у прототипі або `sh scripts/with-postgres.sh node --test test/postgres-contract.test.js` у PostgreSQL-зрізі. [Прототип](../evidence/lab02-prototype.txt) · [PostgreSQL](../evidence/lab02-postgres.txt) | [`feature/lab-02`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-02) |
-| 3   | [Spec](specs/lab-03.md) · [ADR PostgreSQL для інтеграції](../adr/0001-postgresql.md) · [Аудит](audit/lab-03.md)                                    | `lab-03` · `414b0c4`                                   | `make test`, `make mutation`. [11 тестів](../evidence/lab03-test.txt) · [Мутаційний аналіз](../evidence/lab03-mutation-analysis.md)                                                                                                                                          | [`feature/lab-03`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-03) |
-| 4   | [Spec](specs/lab-04.md) · [ADR розгортання](../adr/0003-release.md) · [Аудит](audit/lab-04.md)                                                     | `lab-04` · `a723eb3`. SHA локального образу `d8afd93`  | `make container-check`. [Контейнер](../evidence/lab04-container.txt), [локальна перевірка CI](../evidence/lab04-ci-local.txt), [негативний і позитивний прогін](../evidence/lab04-ci-format-drill.txt)                                                                       | [`feature/lab-04`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-04) |
+| ЛР  | Spec, ADR та аудит                                                                                                                                 | Локальний зріз                                                                              | Команда й докази                                                                                                                                                                                                                                                             | Гілка                                                                                  |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 1   | [Spec](specs/lab-01.md) · [ADR HTTP](../adr/0005-http-foundation.md) · [Аудит](audit/lab-01.md)                                                    | `lab-01` · `7ed3a2a`                                                                        | `npm ci && make check`. [Чиста перевірка](../evidence/lab01-clean-check.txt), [негативний hook](../evidence/lab01-hook.txt), [межі pre-push](../evidence/lab01-pre-push-scope.txt)                                                                                           | [`feature/lab-01`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-01) |
+| 2   | [Spec](specs/lab-02.md) · [ADR PostgreSQL](../adr/0001-postgresql.md) · [ADR контексту](../adr/0002-request-context.md) · [Аудит](audit/lab-02.md) | `lab-02-prototype` · `bf5c661` та `lab-02` · `3e8222d`                                      | Після `npm run build` виконайте `node --test test/prototype.test.js` у прототипі або `sh scripts/with-postgres.sh node --test test/postgres-contract.test.js` у PostgreSQL-зрізі. [Прототип](../evidence/lab02-prototype.txt) · [PostgreSQL](../evidence/lab02-postgres.txt) | [`feature/lab-02`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-02) |
+| 3   | [Spec](specs/lab-03.md) · [ADR PostgreSQL для інтеграції](../adr/0001-postgresql.md) · [Аудит](audit/lab-03.md)                                    | `lab-03` · `414b0c4`                                                                        | `make test`, `make mutation`. [11 тестів](../evidence/lab03-test.txt) · [Мутаційний аналіз](../evidence/lab03-mutation-analysis.md)                                                                                                                                          | [`feature/lab-03`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-03) |
+| 4   | [Spec](specs/lab-04.md) · [ADR розгортання](../adr/0003-release.md) · [Аудит](audit/lab-04.md)                                                     | `lab-04` · `a723eb3`. SHA локального образу `d8afd93`                                       | `make container-check`. [Контейнер](../evidence/lab04-container.txt), [локальна перевірка CI](../evidence/lab04-ci-local.txt), [негативний і позитивний прогін](../evidence/lab04-ci-format-drill.txt)                                                                       | [`feature/lab-04`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-04) |
+| 5   | [Spec](specs/lab-05.md) · [ADR бібліотеки](../adr/0004-booking-library.md) · [Аудит](audit/lab-05.md)                                              | `lab-05` · `86c0307`. Виміри `lab-05-baseline` · `fa66556` та `lab-05-measured` · `41a056c` | `make load` і `make profile` на обох виміряних зрізах. [Виміри, CPU й EXPLAIN](../evidence/lab05-analysis.md) · [Фінальна перевірка](../evidence/lab05-verification.txt)                                                                                                     | [`feature/lab-05`](https://github.com/xczcv/lab-equipment-booking/tree/feature/lab-05) |
 
 ## Чернетки DEFENSE
 
-| ЛР  | Файл                                                      | Стан                                                                       |
-| --- | --------------------------------------------------------- | -------------------------------------------------------------------------- |
-| 1   | [DEFENSE — структура та hooks](defense/lab-01/DEFENSE.md) | Є пояснення вибору node:http і createApp.                                  |
-| 2   | [DEFENSE — API та PostgreSQL](defense/lab-02/DEFENSE.md)  | Студент визначив результат конкуренції та повтору запиту.                  |
-| 3   | [DEFENSE — тестування](defense/lab-03/DEFENSE.md)         | Студент запропонував перевірити межу часу з точністю до 1 мс.              |
-| 4   | [DEFENSE — CI та staging](defense/lab-04/DEFENSE.md)      | На Render працює `7d8b30c`. Запуск ручний. Перевірки PR та CD ще попереду. |
+| ЛР  | Файл                                                              | Стан                                                                       |
+| --- | ----------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| 1   | [DEFENSE — структура та hooks](defense/lab-01/DEFENSE.md)         | Є пояснення вибору node:http і createApp.                                  |
+| 2   | [DEFENSE — API та PostgreSQL](defense/lab-02/DEFENSE.md)          | Студент визначив результат конкуренції та повтору запиту.                  |
+| 3   | [DEFENSE — тестування](defense/lab-03/DEFENSE.md)                 | Студент запропонував перевірити межу часу з точністю до 1 мс.              |
+| 4   | [DEFENSE — CI та staging](defense/lab-04/DEFENSE.md)              | На Render працює `7d8b30c`. Запуск ручний. Перевірки PR та CD ще попереду. |
+| 5   | [DEFENSE — профілювання та бібліотека](defense/lab-05/DEFENSE.md) | Виміри локальні. Прискорення не підтверджено. SHA стенда вказано окремо.   |
 
 Початковий запит власника від 11.12.2026
 
@@ -28,14 +30,17 @@
 
 ## Версії коду
 
-| Зріз                 | Локальний SHA | SHA у гілці публікації |
-| -------------------- | ------------- | ---------------------- |
-| База `main`          | `8b3db1c`     | `8b3db1c`              |
-| ЛР1                  | `7ed3a2a`     | `7ed3a2a`              |
-| ЛР2, повний прототип | `bf5c661`     | `bf5c661`              |
-| ЛР2, PostgreSQL      | `3e8222d`     | `3e8222d`              |
-| ЛР3                  | `414b0c4`     | `f44af22`              |
-| ЛР4                  | `a723eb3`     | `ec85490`              |
+| Зріз                        | Локальний SHA | SHA у гілці публікації |
+| --------------------------- | ------------- | ---------------------- |
+| База `main`                 | `8b3db1c`     | `8b3db1c`              |
+| ЛР1                         | `7ed3a2a`     | `7ed3a2a`              |
+| ЛР2, повний прототип        | `bf5c661`     | `bf5c661`              |
+| ЛР2, PostgreSQL             | `3e8222d`     | `3e8222d`              |
+| ЛР3                         | `414b0c4`     | `f44af22`              |
+| ЛР4                         | `a723eb3`     | `ec85490`              |
+| ЛР5, базова ревізія вимірів | `fa66556`     | `e2e8fa9`              |
+| ЛР5, ревізія з бібліотекою  | `41a056c`     | `3d237a6`              |
+| ЛР5                         | `86c0307`     | `ee86973`              |
 
 ## Відповіді студента від 11.12.2026
 
@@ -64,3 +69,9 @@
 > Я обрав Render, оскільки він дозволяє швидко розгорнути застосунок без ручного налаштування сервера, підтримує інтеграцію з GitHub та автоматичне розгортання після змін у гілці main.
 >
 > Щоб вважати автоматичне розгортання перевіреним, мені потрібно зробити новий коміт у main, переконатися, що Render автоматично запустив процес розгортання, перевірити логи, відповідність хешу коміту та працездатність оновленого застосунку.
+
+### ЛР5
+
+> Я б залишив booking-core окремою бібліотекою, оскільки це дозволяє ізолювати бізнес-логіку, спрощує її тестування, підтримку та повторне використання.
+>
+> Зростання p95 з 11,802 до 12,805 мс становить приблизно 8,5%, або 1 мс. На мою думку, це прийнятний компроміс заради модульності архітектури. Однак перед остаточним рішенням я б повторив вимірювання, щоб переконатися, що погіршення продуктивності спричинене саме виділенням бібліотеки.

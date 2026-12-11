@@ -1,4 +1,4 @@
-.PHONY: check hooks test mutation container-check
+.PHONY: check hooks test mutation container-check load profile
 
 check:
 	npm run check
@@ -15,3 +15,8 @@ mutation:
 
 container-check:
 	sh scripts/check-container.sh
+
+# GNU Make 4.x treats a leading "load " as a directive.
+profile load:
+	npm run build
+	sh scripts/with-postgres.sh node bench/run.js $@
