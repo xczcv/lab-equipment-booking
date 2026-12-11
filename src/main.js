@@ -6,7 +6,7 @@ import { databaseReady } from './stores/postgres/readiness.js';
 import { createPostgresStore } from './stores/postgres/store.js';
 
 const port = Number(process.env.PORT ?? 3000);
-const pool=createPool();
+const pool = createPool();
 try {
   await dbQuery(pool, 'startup', 'SELECT now()');
 } catch (error) {
